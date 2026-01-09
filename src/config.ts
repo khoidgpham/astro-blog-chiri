@@ -4,9 +4,9 @@ export const themeConfig: ThemeConfig = {
   // SITE INFO ///////////////////////////////////////////////////////////////////////////////////////////
   site: {
     website: 'https://chiri.the3ash.com/', // Site domain
-    title: 'CHIRI', // Site title
-    author: '3ASH', // Author name
-    description: 'Minimal blog built by Astro', // Site description
+    title: 'KHOIDGPHAM', // Site title
+    author: 'Khôi Phạm', // Author name
+    description: 'Trang web cá nhân của Khôi', // Site description
     language: 'en-US' // Default language
   },
 
